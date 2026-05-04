@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Big Planetarium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1> Big Planetarium</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="planet.html">Planet Guide</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section class="gallery-hero">
+        <div class="container">
+            <h1>Cosmic Gallery</h1>
+            <p>Explore stunning images and videos from deep space</p>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item" data-media="img1.jpg" data-type="image" data-alt="Nebula formation in deep space">
+                    <img src="img1.jpg" alt="Nebula formation in deep space" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="img2.jpg" data-type="image" data-alt="Galactic core with millions of stars">
+                    <img src="img2.jpg" alt="Galactic core with millions of stars" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="img3.jpg" data-type="image" data-alt="Black hole event horizon simulation">
+                    <img src="img3.jpg" alt="Black hole event horizon simulation" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item video-item" data-media="y-9ZFUxLcnc" data-type="video" data-alt="Star birth time-lapse">
+                    <img src="https://img.youtube.com/vi/y-9ZFUxLcnc/maxresdefault.jpg" alt="Star birth time-lapse" loading="lazy">
+                    <div class="overlay">
+                        <span class="play-btn">▶ Play</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="https://images.pexels.com/photos/13229882/pexels-photo-13229882.png" data-type="image" data-alt="Jupiter with Great Red Spot">
+                    <img src="https://images.pexels.com/photos/13229882/pexels-photo-13229882.png" alt="Jupiter with Great Red Spot" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="https://media.istockphoto.com/id/1218571812/photo/close-up-of-the-surface-of-the-planet-jupiter-texture-or-background.jpg?s=1024x1024&w=is&k=20&c=uDaEMbYAqnnUngkGmjy7cqbmTBukFuyQlICwP7KAD1k=" data-type="image" data-alt="Jupiter cloud bands infrared">
+                    <img src="https://media.istockphoto.com/id/1218571812/photo/close-up-of-the-surface-of-the-planet-jupiter-texture-or-background.jpg?s=1024x1024&w=is&k=20&c=uDaEMbYAqnnUngkGmjy7cqbmTBukFuyQlICwP7KAD1k=" alt="Jupiter cloud bands infrared" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="https://images.pexels.com/photos/20337593/pexels-photo-20337593.jpeg" data-type="image" data-alt="Saturn rings detailed view">
+                    <img src="https://images.pexels.com/photos/20337593/pexels-photo-20337593.jpeg" alt="Saturn rings detailed view" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item video-item" data-media="sBzGGoBQVDA" data-type="video" data-alt="Saturn orbit simulation">
+                    <img src="https://img.youtube.com/vi/sBzGGoBQVDA/maxresdefault.jpg" alt="Saturn and Jupiter orbit simulation" loading="lazy">
+                    <div class="overlay">
+                        <span class="play-btn">▶ Play</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="https://images.pexels.com/photos/17809424/pexels-photo-17809424.jpeg" data-type="image" data-alt="Pillars of Creation Eagle Nebula">
+                    <img src="https://images.pexels.com/photos/17809424/pexels-photo-17809424.jpeg" alt="Pillars of Creation Eagle Nebula" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="data:image/jpeg;base64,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" data-type="image" data-alt="Andromeda Galaxy collision simulation">
+                    <img src="data:image/jpeg;base64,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" alt="Andromeda Galaxy collision simulation" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item video-item" data-media="4disyKG7XtU" data-type="video" data-alt="Andromeda Galaxy collision simulation">
+                    <img src="https://img.youtube.com/vi/4disyKG7XtU/maxresdefault.jpg" alt="Andromeda Galaxy collision simulation" loading="lazy">
+                    <div class="overlay">
+                        <span class="play-btn">▶ Play</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="https://media.istockphoto.com/id/2184638196/photo/earth-at-night-and-northern-lights.jpg?s=1024x1024&w=is&k=20&c=yCUEet2Sm_vy93BE3ACWAiCKEyJhZ4GVsN0CUSuq8MU=" data-type="image" data-alt="Earth from space with auroras">
+                    <img src="https://media.istockphoto.com/id/2184638196/photo/earth-at-night-and-northern-lights.jpg?s=1024x1024&w=is&k=20&c=yCUEet2Sm_vy93BE3ACWAiCKEyJhZ4GVsN0CUSuq8MU=" alt="Earth from space with auroras" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-media="https://media.istockphoto.com/id/2226976270/photo/space-station-orbits-earth-showcasing-stunning-cosmic-view.jpg?s=1024x1024&w=is&k=20&c=n4pytIvFCAqrnrgT43CU2oIXnLPAQ032EAMcOwUCxsM=" data-type="image" data-alt="International Space Station solar transit">
+                    <img src="https://media.istockphoto.com/id/2226976270/photo/space-station-orbits-earth-showcasing-stunning-cosmic-view.jpg?s=1024x1024&w=is&k=20&c=n4pytIvFCAqrnrgT43CU2oIXnLPAQ032EAMcOwUCxsM=" alt="International Space Station solar transit" loading="lazy">
+                    <div class="overlay">
+                        <span class="view-btn">View</span>
+                    </div>
+                </div>
+
+  <div class="gallery-item video-item" data-media="FG0fTKAqZ5g" data-type="video" data-alt="ISS Earth flyover">
+    <img src="https://img.youtube.com/vi/FG0fTKAqZ5g/maxresdefault.jpg" alt="ISS Earth flyover" loading="lazy">
+    <div class="overlay">
+        <span class="play-btn">▶ Play</span>
+    </div>
+</div>
+           
+    </section>
+</main>
+
+<div class="modal" id="galleryModal">
+    <div class="modal-content"></div>
+</div>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2024 Big Planetarium. Reach for the stars.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
